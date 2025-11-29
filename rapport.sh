@@ -15,7 +15,6 @@ DATE=$(date +"%Y-%m-%d %H:%M:%S")
 sudo touch "$RAPPORT"
 sudo chmod 666 "$RAPPORT"
 
-# ----- QUOTA /home -----
 USED_HOME=$(quota -u "$USER_HOME" | awk -v part="$HOME_PART" '$1==part {print $2}')
 SOFT_HOME=$(quota -u "$USER_HOME" | awk -v part="$HOME_PART" '$1==part {print $3}')
 HARD_HOME=$(quota -u "$USER_HOME" | awk -v part="$HOME_PART" '$1==part {print $4}')
