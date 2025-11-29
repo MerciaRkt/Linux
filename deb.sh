@@ -9,4 +9,3 @@ sudo cp "$DEB_SRC"/*.deb "$REPO_DIR"
 cd "$REPO_DIR"
 dpkg-scanpackages . /dev/null | gzip -9c | sudo tee Packages.gz > /dev/null
 
-echo " http://192.168.11.206/replocal"
